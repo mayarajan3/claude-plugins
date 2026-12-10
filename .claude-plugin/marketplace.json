@@ -1,0 +1,14 @@
+{
+  "name": "mayarajan3-plugins",
+  "description": "Maya Rajan's Claude Code plugins",
+  "owner": {
+    "name": "Maya Rajan"
+  },
+  "plugins": [
+    {
+      "name": "apprentice",
+      "source": "./plugins/apprentice",
+      "description": "An output style that gives a short tour of the code before each task, asks for your plan and your commit message, and asks only about real design decisions"
+    }
+  ]
+}

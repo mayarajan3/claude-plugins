@@ -1,0 +1,9 @@
+{
+  "name": "apprentice",
+  "version": "0.2.0",
+  "description": "An output style that gives a short tour of the code before each task, asks for your plan and your commit message, and asks only about real design decisions",
+  "author": {
+    "name": "Maya Rajan"
+  },
+  "repository": "https://github.com/mayarajan3/claude-plugins"
+}
